@@ -31,3 +31,14 @@ This reduces the Armour provided by Master Crafted from 2 to 1, except for Power
 This adds Penetrating to all Rend weapons equal to 1/2, rounded down. Penetrating doesn't show up in qualities but should show up in final calculation. The reasoning behind this is that Rend feels like a weak trait that gets beaten, when you compare Mono Sword vs Chainsword. It is always better to deal damage now, instead of next turn.
 
 ![BoostRend](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/boostrend.png)
+
+# Not Implemented House Rules
+## Change to Master Crafted & Shoddy
+This won't be implemented as it would be a mess. 
+
+![MasterShoddy](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/House%20Rule%20Master%20Crafted%20and%20Shoddy%20Items.png)
+
+## Shoddy Armour
+Per rules, Shoddy armour should have its Armour reduced by 2, the system doesn't take account to it. When it does, I will implement this part of the house rule.
+
+![ShoddyArmour](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/House%20Rule%20Master%20Crafted%20Armour.png)
