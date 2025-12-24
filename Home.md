@@ -1,5 +1,11 @@
 Welcome to the ImpMal-Community wiki! All these options can be found in the settings of the module. Images show options checked - none of these options are on by default.
 
+# Features
+## Roll Prompter
+![RollPrompt](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/rollprompter.png)
+
+Made a roll prompter, so you can make your players make a specific test. You can make all players make the roll or just specific ones, choosing a skill and specialization (it only fills those that are in the system). You can also add a modifier or SL bonus/penalty. Advantage and disadvantage isn't supported.
+
 # Changes
 ## Change Condition/Zone Images
 Allows changing of condition, zone and other icons that are in the system. The basic icons were done by me, but you can point to a different folder.
