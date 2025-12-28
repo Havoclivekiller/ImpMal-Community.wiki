@@ -4,7 +4,7 @@ Welcome to the ImpMal-Community wiki! All these options can be found in the sett
 ## Roll Prompter
 ![RollPrompt](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/rollprompter.png)
 
-Made a roll prompter, so you can make your players make a specific test. You can make all players make the roll or just specific ones, choosing a skill and specialization (it only fills those that are in the system). You can also add a modifier or SL bonus/penalty. Advantage and disadvantage isn't supported.
+Made a roll prompter, so you can make your players make a specific test. You can make all players make the roll or just specific ones, choosing a skill and specialization. You can also add a modifier or SL bonus/penalty. Advantage and disadvantage isn't supported.
 
 # Changes
 ## Change Condition/Zone Images
