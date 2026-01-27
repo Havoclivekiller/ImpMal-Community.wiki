@@ -4,10 +4,12 @@ Welcome to the ImpMal-Community wiki! All these options can be found in the sett
 ## Roll Prompter
 ![RollPrompt](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/rollprompter.png)
 
-Made a roll prompter, so you can make your players make a specific test. You can make all players make the roll or just specific ones, choosing a skill and specialization. You can also add a modifier or SL bonus/penalty. Advantage and disadvantage isn't supported.
+Made a roll prompter, so you can make your players make a specific test. You can make all players make the roll or just specific ones, choosing a skill and specialization. You can also add a modifier or SL bonus/penalty.
 
 ## Automated Criticals on NPCs
 These two options automate adding Criticals into NPCs. If "Show NPC..." isn't checked, the Critical will now show up in the chat but will silently be added to the NPC.
+
+![AutoCrit](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/autocrits.png)
 
 # Changes
 ## Change Condition/Zone Images
@@ -26,12 +28,21 @@ When you drag your token, you can see the relative speeds based on the optional 
 ## Delete Initiative Message
 This auto deletes initiative messages. It is best used if Alternative Initiative isn't used.
 
+![DeleteInit](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/deleteinit.png)
+
 ## Shorten Ranges
 This uses the ranges from the CRB and changes how they are displayed in ranges.
+
+![Short1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/shortenRange1.png)
+![Short2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/shortenRange2.png)
 
 # Optional
 ## Shooting into Melee
 This adds an input in Ranged attacks for Shooting Into Melee optional rule - for each creature next to target, you get -1 SL. If you fail by the number of -SL from Shooting into Melee, a tag will be added that you hit the wrong target.
+
+![ShootingMelee1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee1.png)
+![ShootingMelee2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee2.png)
+![ShootingMelee3](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee3.png)
 
 # House Rules
 ## Alternative Initiative
