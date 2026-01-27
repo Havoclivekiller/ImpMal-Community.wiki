@@ -20,6 +20,10 @@ When you drag your token, you can see the relative speeds based on the optional 
 
 ![TokenRuler2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/tokenruler2.png)
 
+# Optional
+## Shooting into Melee
+This adds an input in Ranged attacks for Shooting Into Melee optional rule - for each creature next to target, you get -1 SL. If you fail by the number of -SL from Shooting into Melee, a tag will be added that you hit the wrong target.
+
 # House Rules
 ## Alternative Initiative
 Basic initiative is set by the stats of the character, never changing. Here you can introduce your own initiative formula. Here's the default version `d10 + @combat.initiative + @skills.reflexes.total/100`, which rolls 1d10 and adds the default initiative value, making it varied.
@@ -37,6 +41,8 @@ This reduces the Armour provided by Master Crafted from 2 to 1, except for Power
 This adds Penetrating to all Rend weapons equal to 1/2, rounded down. Penetrating doesn't show up in qualities but should show up in final calculation. The reasoning behind this is that Rend feels like a weak trait that gets beaten, when you compare Mono Sword vs Chainsword. It is always better to deal damage now, instead of next turn.
 
 ![BoostRend](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/boostrend.png)
+
+
 
 # Not Implemented House Rules
 ## Change to Master Crafted & Shoddy
