@@ -6,6 +6,9 @@ Welcome to the ImpMal-Community wiki! All these options can be found in the sett
 
 Made a roll prompter, so you can make your players make a specific test. You can make all players make the roll or just specific ones, choosing a skill and specialization. You can also add a modifier or SL bonus/penalty. Advantage and disadvantage isn't supported.
 
+## Automated Criticals on NPCs
+These two options automate adding Criticals into NPCs. If "Show NPC..." isn't checked, the Critical will now show up in the chat but will silently be added to the NPC.
+
 # Changes
 ## Change Condition/Zone Images
 Allows changing of condition, zone and other icons that are in the system. The basic icons were done by me, but you can point to a different folder.
