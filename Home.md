@@ -34,6 +34,7 @@ This auto deletes initiative messages. It is best used if Alternative Initiative
 This uses the ranges from the CRB and changes how they are displayed in ranges.
 
 ![Short1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/shortenRange1.png)
+
 ![Short2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/shortenRange2.png)
 
 # Optional
@@ -41,7 +42,9 @@ This uses the ranges from the CRB and changes how they are displayed in ranges.
 This adds an input in Ranged attacks for Shooting Into Melee optional rule - for each creature next to target, you get -1 SL. If you fail by the number of -SL from Shooting into Melee, a tag will be added that you hit the wrong target.
 
 ![ShootingMelee1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee1.png)
+
 ![ShootingMelee2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee2.png)
+
 ![ShootingMelee3](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee3.png)
 
 # House Rules
