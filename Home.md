@@ -1,6 +1,11 @@
 Welcome to the ImpMal-Community wiki! All these options can be found in the settings of the module. Images show options checked - none of these options are on by default.
 
 # Features
+## Party Sheet
+![PartySheet1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/PartySheet1.png)
+
+Check next page!
+
 ## Roll Prompter
 ![RollPrompt](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/rollprompter.png)
 
