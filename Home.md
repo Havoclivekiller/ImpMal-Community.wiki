@@ -23,6 +23,12 @@ When you drag your token, you can see the relative speeds based on the optional 
 
 ![TokenRuler2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/tokenruler2.png)
 
+## Delete Initiative Message
+This auto deletes initiative messages. It is best used if Alternative Initiative isn't used.
+
+## Shorten Ranges
+This uses the ranges from the CRB and changes how they are displayed in ranges.
+
 # Optional
 ## Shooting into Melee
 This adds an input in Ranged attacks for Shooting Into Melee optional rule - for each creature next to target, you get -1 SL. If you fail by the number of -SL from Shooting into Melee, a tag will be added that you hit the wrong target.
