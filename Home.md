@@ -16,6 +16,12 @@ These two options automate adding Criticals into NPCs. If "Show NPC..." isn't ch
 
 ![AutoCrit](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/autocrits.png)
 
+## Counter Attack Talent Support (by @Causodes)
+This option, when enabled, will insert a button to Opposed chat message, if the defender wins and has the Counter Attack talent. You can either have the button to be always used or to enforce the limit, which is reset during combat rounds.
+
+![CounterAttack1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/counterattack1.png)
+![CounterAttack2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/counterattack2.png)
+
 # Changes
 ## Change Condition/Zone Images
 Allows changing of condition, zone and other icons that are in the system. The basic icons were done by me, but you can point to a different folder.
