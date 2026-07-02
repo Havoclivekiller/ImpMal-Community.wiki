@@ -71,10 +71,16 @@ Some tests in the book, that are outside of combat, mention Criticals and Fumble
 This reduces the Armour provided by Master Crafted from 2 to 1, except for Power type of armour like Light Power Armour and Power Armour. The reasoning behind this is that Master Crafted makes it easy to: skip upgrades and make wacky combinations with Subtle. Making it +1 instead of +2 allows to have upgrades without the need to be Master Crafted the next step and does not create as wacky of values. It is advised to increase Master Crafted Armour effects that have special effects like Flak Armour grants +1, increase it to +2 on Master Crafted.
 
 ![AltMaster](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/altmaster.png)
+
 ## Boosted Rend
 This adds Penetrating to all Rend weapons equal to 1/2, rounded down. Penetrating doesn't show up in qualities but should show up in final calculation. The reasoning behind this is that Rend feels like a weak trait that gets beaten, when you compare Mono Sword vs Chainsword. It is always better to deal damage now, instead of next turn.
 
 ![BoostRend](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/boostrend.png)
+
+## Limit Force Damage
+This limits Force Weapon bonus damage to Willpower Bonus of the wielder. Damage still is doubled against Daemon species of enemies. This was done because melee psykers are very powerful and taking Sanctioned Psyker is more for damage than amount of power you can wield. Thus, someone with powers like Iron Limb, 50 Willpower and Sanctioned Psyker could easily get +20 Damage on a single swing.
+
+![forceNerf](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/forceNerf.png)
 
 
 
