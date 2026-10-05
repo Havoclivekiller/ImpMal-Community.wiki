@@ -48,6 +48,11 @@ This uses the ranges from the CRB and changes how they are displayed in ranges.
 
 ![Short2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/shortenRange2.png)
 
+## Zone Tooltip
+When you hover over a Region (Zone) and hold the Left Alt (you can configure this), you will see a tooltip show up with information about that Region's Traits and Effects.
+
+![ZoneTooltipImg](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/zonetooltip.png)
+
 # Optional
 ## Shooting into Melee
 This adds an input in Ranged attacks for Shooting Into Melee optional rule - for each creature next to target, you get -1 SL. If you fail by the number of -SL from Shooting into Melee, a tag will be added that you hit the wrong target.
