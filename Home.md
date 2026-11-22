@@ -63,6 +63,20 @@ This adds an input in Ranged attacks for Shooting Into Melee optional rule - for
 
 ![ShootingMelee3](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee3.png)
 
+## Automate Spread
+Spread Trait of weapons can now be automated using these options. This might be removed if it will be added in system itself.
+
+![Spread1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/automatespread1.png)
+
+![Spread2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/automatespread2.png)
+
+## Automate Inflict
+Inflict Trait of weapons can now be automated using these options. This might be removed if it will be added in system itself.
+
+![Inflict1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/automateinflict1.png)
+
+![Inflict2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/automateinflict2.png)
+
 # House Rules
 ## Alternative Initiative
 Basic initiative is set by the stats of the character, never changing. Here you can introduce your own initiative formula. Here's the default version `d10 + @combat.initiative + @skills.reflexes.total/100`, which rolls 1d10 and adds the default initiative value, making it varied.
@@ -86,6 +100,13 @@ This adds Penetrating to all Rend weapons equal to 1/2, rounded down. Penetratin
 This limits Force Weapon bonus damage to Willpower Bonus of the wielder. Damage still is doubled against Daemon species of enemies. This was done because melee psykers are very powerful and taking Sanctioned Psyker is more for damage than amount of power you can wield. Thus, someone with powers like Iron Limb, 50 Willpower and Sanctioned Psyker could easily get +20 Damage on a single swing.
 
 ![forceNerf](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/forceNerf.png)
+
+## Additional Ranges
+If you use many Zones and want some weapons to go beyond Extreme. You can use this option.
+
+![BeyondRanges1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/additionalranges1.png)
+
+![BeyondRanges2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/additionalranges2.png)
 
 
 
