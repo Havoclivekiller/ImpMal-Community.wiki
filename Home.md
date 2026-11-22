@@ -64,14 +64,14 @@ This adds an input in Ranged attacks for Shooting Into Melee optional rule - for
 ![ShootingMelee3](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/ShootingIntoMelee3.png)
 
 ## Automate Spread
-Spread Trait of weapons can now be automated using these options. This might be removed if it will be added in system itself.
+Spread Trait of weapons can now be automated using these options. This might be removed if it will be added in system itself. Spread has many configurations, thus it has its own settings window. Each should be self-explanatory.
 
 ![Spread1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/automatespread1.png)
 
 ![Spread2](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/automatespread2.png)
 
 ## Automate Inflict
-Inflict Trait of weapons can now be automated using these options. This might be removed if it will be added in system itself.
+Inflict Trait of weapons can now be automated using these options. This might be removed if it will be added in system itself. Three options are here: Enabled will apply Condition to everybody based on the damage/no-damage rules or they can do tests based on Optional Rules in the CRB, the last one can be set that Troop level enemies will not make tests, thus speeding up combat.
 
 ![Inflict1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/automateinflict1.png)
 
@@ -102,7 +102,7 @@ This limits Force Weapon bonus damage to Willpower Bonus of the wielder. Damage 
 ![forceNerf](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/forceNerf.png)
 
 ## Additional Ranges
-If you use many Zones and want some weapons to go beyond Extreme. You can use this option.
+If you use many Zones and want some weapons to go beyond Extreme. You can use this option. Setting it to 0 will remove additional ranges.
 
 ![BeyondRanges1](https://github.com/Havoclivekiller/ImpMal-Community/blob/main/img/additionalranges1.png)
 
